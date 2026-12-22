@@ -1,0 +1,37 @@
+101 ICON "app.ico"
+#ifdef UC_UNINSTALL
+1 24 "uninstall.manifest"
+#else
+#ifndef EC_TEST
+1 24 "app.manifest"
+#endif
+102 RCDATA "wintun.dll.gz"
+103 RCDATA "LICENSE.txt"
+#endif
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS 0x40004
+ FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "ProductName", "UniConnect"
+#ifdef UC_UNINSTALL
+   VALUE "FileDescription", "Uninstall UniConnect"
+   VALUE "OriginalFilename", "uninst.exe"
+#else
+   VALUE "FileDescription", "UniConnect for Windows"
+   VALUE "OriginalFilename", "UniConnect.exe"
+#endif
+   VALUE "FileVersion", "1.0.0.0"
+   VALUE "ProductVersion", "1.0.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

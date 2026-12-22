@@ -1,0 +1,19 @@
+# Local builds, editors and native toolchains
+build/
+.cpp-build/
+*.exe
+*.msi
+*.dll
+*.obj
+*.o
+*.pdb
+.vs/
+.idea/
+.DS_Store
+
+# Local user state
+password.txt
+config.ini
+config.ini.*.tmp
+*.log
+*.log.old
